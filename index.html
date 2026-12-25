@@ -74,6 +74,13 @@ dialog{width:min(420px,calc(100vw - 32px));border:0;padding:28px;color:#111;back
 @media(max-width:540px){.duo{grid-template-columns:minmax(0,1fr)}.list{grid-template-columns:minmax(0,1fr)}.fac{gap:30px 14px}.fac b{font-size:19px;margin-top:12px}.fac span{font-size:15px;line-height:1.5;display:block}.fac .pic small{padding:3px 8px}.mon{grid-template-columns:repeat(4,minmax(0,1fr))}.gal{gap:4px}.gal figcaption{font-size:17px;padding:34px 14px 12px}.dock{inset:auto 0 0;padding:10px 12px;background:#fff;box-shadow:0 -1px 0 var(--line);flex-wrap:wrap}.dock .btn{flex:1;box-shadow:none;padding-inline:10px}.dock .btn.wa{border-color:#111}footer{padding-bottom:120px}.hero p{font-size:18px}#num{display:none}.ctl{gap:10px}.bar button{padding-inline:10px}}
 @media(max-width:1180px){header .tel{display:none}}
 @media(max-width:1020px){:root,:root[data-theme]{--bar:72px}header nav{display:none}#open{display:inline-flex}header .in{grid-template-columns:1fr auto;gap:12px}header .btn{padding:6px 16px;font-size:13px;letter-spacing:.12em}.end{gap:6px}header.slim .in{height:64px}}
+@media(max-width:860px){.board img{margin-inline:0}}
+@media(min-width:600px) and (max-width:860px){.rooms article{grid-template-columns:1.1fr 1fr;gap:28px;align-items:center}}
+@media(max-width:359px){.soc{gap:8px}.soc a{width:44px;height:44px}.soc .share{min-height:44px;padding-inline:14px}header .logo{min-height:44px;display:flex;align-items:center}}
+@media(min-width:1700px){.in,header .in{max-width:1660px;padding-inline:5vw}.hero{max-height:1200px}}
+/* A phone held sideways: the whole opening fits on the screen. */
+@media(max-height:500px) and (orientation:landscape){:root,:root[data-theme]{--bar:60px}header .logo img,header.slim .logo img{width:190px}header.slim .in{height:56px}.hero{height:calc(100svh - var(--bar));min-height:270px}.hero .in{padding-bottom:16px}.hero h1{font-size:32px;max-width:none}.hero p{font-size:16px;max-width:none;margin:6px 0 14px}.hero .btn{min-height:46px;padding-block:6px}.soc{margin:4px 0 0}.soc a{width:44px;height:44px}.soc .share{min-height:44px}.ctl{position:absolute;bottom:16px;margin:0}.film{min-height:0}#menu .big{padding:9px 0;font-size:24px}}
+@media(max-height:500px) and (max-width:830px) and (orientation:landscape){.hero .share,#num{display:none}#cap{max-width:calc(100vw - 400px);line-height:1.25}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}#menu{animation:none!important}#show>*{animation:none!important}}
 </style></head><body id="top">
 <header><div class="in"><a href="#top" class="logo" aria-label="Ekobiz Nature Resort"><img src="photos/ekobiz-logo-side.svg" alt="Ekobiz Nature Resort" width="1184" height="320"></a><nav aria-label="Main">
